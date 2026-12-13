@@ -1,0 +1,13 @@
+[Export]
+disable_ui = true
+enabled = true
+offer_binder = false
+# slider_server_url = "https://your_public_server_domain"
+
+[SliderServer]
+host = "0.0.0.0"
+port = 8080
+
+[Precompute]
+enabled = true
+max_filesize_per_group = 10000000
